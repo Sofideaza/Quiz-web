@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="game-container">
+    <div class="sub-title">
+      <span class="find">Find the</span>
+      <br>
+      <span class="hidden">Hidden Word</span>
+    </div>
+    <div class="word" id="hiddenWord"></div>
+    <div class="status">
+      tries: <span id="tries">0/6</span> &nbsp;|&nbsp;
+      mistakes: <span class="mistakes" id="mistakes"></span>
+    </div>
+    <input type="text" id="letterInput" maxlength="20" autocomplete="off" />
+    <br>
+    <button id="randomBtn">Random</button>
+    <div class="message" id="message"></div>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>

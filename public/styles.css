@@ -1,0 +1,95 @@
+body {
+  background: #E55176;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+h1 {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+.game-container {
+  background: #1E1E1E;
+  border-radius: 20px;
+  padding: 40px 30px;
+  margin-top: 20px;
+  box-shadow: 0 4px 24px #D0355C;
+  text-align: center;
+  min-width: 350px;
+  max-width: 400px;
+}
+.sub-title {
+  margin-bottom: 20px;
+}
+.find {
+  color: #E55176;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+.hidden {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+}
+.word {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+.status {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+.mistakes {
+  color: #8E6E69;
+}
+input[type="text"] {
+  font-size: 2rem;
+  text-align: center;
+  width: 60px;
+  border-radius: 12px;
+  border: 2px solid #E55176;
+  margin-bottom: 20px;
+  background: #1E1E1E;
+  color: #fff;
+  padding: 10px;
+}
+button {
+  background: #E55176;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 40px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+  box-shadow: 0 2px 8px #D0355C44;
+}
+.message {
+  font-size: 1.5rem;
+  margin-top: 20px;
+}
+.win { color: #8E6E69; }
+.lose { color: #D0355C; }
+
+.letter-box {
+  display: inline-block;
+  width: 40px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+  border-bottom: 4px solid #ffffff;
+  line-height: 2.1rem;
+  margin: 0;
+}
